@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-03 07:00:47",
+  "generated_utc": "2026-12-03 08:00:42",
   "source": "https://edge.pse.com.ph",
   "index": {
-    "as_of": "Dec 3, 2026 3:00 PM",
+    "as_of": "Dec 3, 2026 4:00 PM",
     "market_status": "CLOSED",
     "indices": [
       {
@@ -55,9 +55,9 @@
       }
     ],
     "market_summary": {
-      "Total Volume": 439380457.0,
-      "Total Trades": 92341.0,
-      "Total Value": 6403170320.0,
+      "Total Volume": 439477187.0,
+      "Total Trades": 92360.0,
+      "Total Value": 6405883096.0,
       "Advances": 98.0,
       "Declines": 69.0,
       "Unchanged": 69.0
@@ -192,9 +192,9 @@
       "change_amount": 0.32,
       "change_pct": 2.52,
       "high": 12.8,
-      "value": 282785494.0,
+      "value": 282786732.0,
       "low": 12.38,
-      "volume": 22752500.0,
+      "volume": 22752600.0,
       "average_price": 12.43,
       "fifty_two_week_high": 23.65,
       "fifty_two_week_low": 12.42
@@ -246,9 +246,9 @@
       "change_amount": 1.5,
       "change_pct": 1.5,
       "high": 99.0,
-      "value": 54680300.0,
+      "value": 55665300.0,
       "low": 97.0,
-      "volume": 555040.0,
+      "volume": 565040.0,
       "average_price": 98.52,
       "fifty_two_week_high": 125.5,
       "fifty_two_week_low": 87.0
@@ -300,10 +300,10 @@
       "change_amount": 0.25,
       "change_pct": 0.4,
       "high": 62.3,
-      "value": 51769749.5,
+      "value": 53397587.0,
       "low": 61.9,
-      "volume": 832800.0,
-      "average_price": 62.16,
+      "volume": 858950.0,
+      "average_price": 62.17,
       "fifty_two_week_high": 78.25,
       "fifty_two_week_low": 58.5
     },
@@ -589,9 +589,9 @@
       "change_amount": 3.5,
       "change_pct": 5.6,
       "high": 66.0,
-      "value": 14975601.0,
+      "value": 14976261.0,
       "low": 62.5,
-      "volume": 231520.0,
+      "volume": 231530.0,
       "average_price": 64.68,
       "fifty_two_week_high": 86.0,
       "fifty_two_week_low": 55.0
@@ -616,9 +616,9 @@
       "change_amount": 8.8,
       "change_pct": 1.98,
       "high": 459.8,
-      "value": 482266714.0,
+      "value": 482271242.0,
       "low": 436.0,
-      "volume": 1062770.0,
+      "volume": 1062780.0,
       "average_price": 453.78,
       "fifty_two_week_high": 679.5,
       "fifty_two_week_low": 338.2
