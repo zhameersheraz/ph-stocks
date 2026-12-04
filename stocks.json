@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-04 22:30:37",
+  "generated_utc": "2026-12-04 23:30:35",
   "source": "https://edge.pse.com.ph",
   "index": {
-    "as_of": "Dec 4, 2026 5:00 PM",
+    "as_of": "Dec 4, 2026 5:30 PM",
     "market_status": "CLOSED",
     "indices": [
       {
@@ -314,7 +314,7 @@
       "logo_url": "https://edge.pse.com.ph/clogo/124/cl5b0fbcaer79.png",
       "status": "Open",
       "market_cap": 130648882784.2,
-      "outstanding_shares": 2102748248.0,
+      "outstanding_shares": 2102154188.0,
       "listed_shares": 2230160190.0,
       "issued_shares": 2230160190.0,
       "free_float_pct": 42.21,
