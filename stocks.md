@@ -1,11 +1,11 @@
 # ph-stocks — Philippine Stock Exchange snapshot
 
-_Last updated: **2026-12-06 23:00:42** UTC_
+_Last updated: **2026-12-07 00:00:48** UTC_
 
 _Source: [PSE Edge](https://edge.pse.com.ph) — refreshed every hour_
 
 **Market status:** `CLOSED`  
-**As of:** Dec 4, 2026 5:30 PM  
+**As of:** Dec 7, 2026 8:00 AM  
 
 ## Indices
 
@@ -24,16 +24,16 @@ _Source: [PSE Edge](https://edge.pse.com.ph) — refreshed every hour_
 
 | Metric | Value |
 |---|---:|
-| Total Volume | 1.40B |
-| Total Trades | 101.8K |
-| Total Value | 8.14B |
-| Advances | 62 |
-| Declines | 116 |
-| Unchanged | 69 |
+| Total Volume | 0 |
+| Total Trades | 0 |
+| Total Value | 0 |
+| Advances | 0 |
+| Declines | 0 |
+| Unchanged | 0 |
 
 ## Stocks
 
-_Tracking 21 Philippine blue chips._
+_Tracking 18 Philippine blue chips._
 
 | Symbol | Last | Open | High | Low | Prev Close | Change | Volume | Value | Mkt Cap |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
@@ -48,13 +48,10 @@ _Tracking 21 Philippine blue chips._
 | **JGS** | ₱16.50 | ₱16.88 | ₱17.22 | ₱16.50 | ₱16.86 | ▼ -0.36 (-2.14%) | 1.94M | 32.49M | 126.80B |
 | **LTG** | ₱15.32 | ₱15.72 | ₱15.76 | ₱15.32 | ₱15.72 | ▼ -0.40 (-2.54%) | 1.30M | 20.06M | 170.11B |
 | **MBT** | ₱61.00 | ₱62.25 | ₱62.30 | ₱61.00 | ₱62.25 | ▼ -1.25 (-2.01%) | 2.52M | 154.41M | 279.96B |
-| **MEG** | ₱1.93 | ₱1.99 | ₱1.99 | ₱1.92 | ₱1.96 | ▼ -0.03 (-1.53%) | 31.04M | 60.52M | 63.37B |
-| **MER** | ₱427.00 | ₱453.40 | ₱455.00 | ₱427.00 | ₱452.80 | ▼ -25.80 (-5.70%) | 1.94M | 844.16M | 510.35B |
 | **PGOLD** | ₱39.15 | ₱40.10 | ₱40.15 | ₱39.15 | ₱40.10 | ▼ -0.95 (-2.37%) | 682.5K | 27.06M | 115.49B |
 | **RRHI** | ₱38.00 | — | — | — | ₱38.00 | — | — | — | 40.49B |
 | **SECB** | ₱58.95 | ₱60.95 | ₱60.95 | ₱58.00 | ₱60.90 | ▼ -1.95 (-3.20%) | 403.2K | 24.22M | 45.89B |
 | **SM** | ₱593.00 | ₱611.00 | ₱611.00 | ₱590.50 | ₱612.00 | ▼ -19.00 (-3.10%) | 401.2K | 238.18M | 740.02B |
-| **SMC** | ₱66.00 | ₱66.00 | ₱66.00 | ₱65.00 | ₱66.00 | ▲ +0.00 (+0.00%) | 231.8K | 15.26M | 157.34B |
 | **SMPH** | ₱16.10 | ₱16.90 | ₱17.00 | ₱16.10 | ₱16.90 | ▼ -0.80 (-4.73%) | 7.59M | 123.53M | 480.45B |
 | **TEL** | ₱901.00 | ₱925.00 | ₱928.00 | ₱901.00 | ₱925.00 | ▼ -24.00 (-2.59%) | 334.4K | 303.27M | 199.85B |
 | **URC** | ₱61.05 | ₱62.15 | ₱62.20 | ₱61.00 | ₱62.15 | ▼ -1.10 (-1.77%) | 515.0K | 31.55M | 130.64B |
