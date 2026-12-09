@@ -1,59 +1,10 @@
 {
-  "generated_utc": "2026-12-09 00:30:38",
+  "generated_utc": "2026-12-09 01:30:34",
   "source": "https://edge.pse.com.ph",
   "index": {
-    "as_of": "Dec 9, 2026 8:29 AM",
-    "market_status": "CLOSED",
-    "indices": [
-      {
-        "name": "PSEi",
-        "value": 5608.3,
-        "change": 63.62,
-        "change_pct": 1.15
-      },
-      {
-        "name": "All Shares",
-        "value": 3093.78,
-        "change": 20.4,
-        "change_pct": 0.66
-      },
-      {
-        "name": "Financials",
-        "value": 1836.25,
-        "change": 5.66,
-        "change_pct": 0.31
-      },
-      {
-        "name": "Industrial",
-        "value": 7223.07,
-        "change": 114.55,
-        "change_pct": 1.61
-      },
-      {
-        "name": "Holding Firms",
-        "value": 4303.4,
-        "change": 62.14,
-        "change_pct": 1.47
-      },
-      {
-        "name": "Services",
-        "value": 2824.37,
-        "change": 47.15,
-        "change_pct": 1.7
-      },
-      {
-        "name": "Mining and Oil",
-        "value": 16678.33,
-        "change": 241.69,
-        "change_pct": 1.47
-      },
-      {
-        "name": "Property",
-        "value": 1644.21,
-        "change": 10.7,
-        "change_pct": 0.65
-      }
-    ],
+    "as_of": "Dec 9, 2026 9:29 AM",
+    "market_status": "PREOPEN",
+    "indices": [],
     "market_summary": {
       "Total Volume": 0.0,
       "Total Trades": 0.0,
@@ -67,7 +18,7 @@
     {
       "symbol": "RRHI",
       "name": "Robinsons Retail Holdings, Inc.",
-      "as_of": "Dec 07, 2026 02:50 PM",
+      "as_of": null,
       "logo_url": "https://edge.pse.com.ph/clogo/646/cl530e9909r430.jpg",
       "status": "Suspended",
       "market_cap": 40493504330.0,
