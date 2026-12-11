@@ -1,42 +1,34 @@
 # ph-stocks — Philippine Stock Exchange snapshot
 
-_Last updated: **2026-12-11 00:30:42** UTC_
+_Last updated: **2026-12-11 01:30:35** UTC_
 
 _Source: [PSE Edge](https://edge.pse.com.ph) — refreshed every hour_
 
-**Market status:** `CLOSED`  
-**As of:** Dec 11, 2026 8:30 AM  
-
-## Indices
-
-| Index | Value | Change | % Change |
-|---|---:|---:|---:|
-| PSEi | 5,646.63 | +15.80 | +0.28% |
-| All Shares | 3,118.76 | +0.11 | +0.00% |
-| Financials | 1,861.45 | +9.26 | +0.50% |
-| Industrial | 7,324.59 | +37.61 | +0.52% |
-| Holding Firms | 4,340.93 | +97.85 | +2.31% |
-| Services | 2,814.43 | +91.15 | +3.14% |
-| Mining and Oil | 16,800.35 | +124.74 | +0.75% |
-| Property | 1,659.08 | +9.04 | +0.55% |
+**Market status:** `PREOPEN`  
+**As of:** Dec 11, 2026 9:30 AM  
 
 ## Market Summary
 
 | Metric | Value |
 |---|---:|
-| Total Volume | 0 |
-| Total Trades | 0 |
-| Total Value | 0 |
+| Total Volume | 10.47M |
+| Total Trades | 3 |
+| Total Value | 233.10M |
 | Advances | 0 |
 | Declines | 0 |
 | Unchanged | 0 |
 
 ## Stocks
 
-_Tracking 1 Philippine blue chips._
+_Tracking 6 Philippine blue chips._
 
 | Symbol | Last | Open | High | Low | Prev Close | Change | Volume | Value | Mkt Cap |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| **AC** | ₱500.00 | ₱500.00 | ₱500.00 | ₱500.00 | ₱505.00 | ▼ -5.00 (-0.99%) | 10 | 5.0K | 313.31B |
+| **ALI** | ₱13.24 | ₱13.24 | ₱13.24 | ₱13.24 | ₱13.28 | ▼ -0.04 (-0.30%) | 1.1K | 14.6K | 189.81B |
+| **BDO** | ₱124.00 | ₱124.00 | ₱124.00 | ₱124.00 | ₱124.40 | ▼ -0.40 (-0.32%) | 70 | 8.7K | 663.83B |
+| **BPI** | ₱97.00 | ₱97.00 | ₱97.00 | ₱97.00 | ₱97.00 | ▲ +0.00 (+0.00%) | 10 | 970 | 513.75B |
+| **CBC** | ₱53.00 | ₱53.00 | ₱53.00 | ₱53.00 | ₱52.60 | ▲ +0.40 (+0.76%) | 10 | 530 | 141.56B |
 | **RRHI** | ₱38.00 | — | — | — | ₱38.00 | — | — | — | 40.49B |
 
 ---
