@@ -1,63 +1,63 @@
 {
-  "generated_utc": "2026-12-15 04:00:42",
+  "generated_utc": "2026-12-15 05:00:46",
   "source": "https://edge.pse.com.ph",
   "index": {
-    "as_of": "Dec 15, 2026 12:00 PM",
-    "market_status": "RECESS",
+    "as_of": "Dec 15, 2026 1:00 PM",
+    "market_status": "OPEN",
     "indices": [
       {
         "name": "PSEi",
-        "value": 5549.08,
-        "change": 31.05,
-        "change_pct": 0.56
+        "value": 5549.19,
+        "change": 30.94,
+        "change_pct": 0.55
       },
       {
         "name": "All Shares",
-        "value": 3089.21,
-        "change": 7.56,
-        "change_pct": 0.24
+        "value": 3089.66,
+        "change": 7.11,
+        "change_pct": 0.23
       },
       {
         "name": "Financials",
-        "value": 1839.28,
-        "change": 1.56,
-        "change_pct": 0.09
-      },
-      {
-        "name": "Industrial",
-        "value": 7305.01,
-        "change": 8.64,
+        "value": 1839.93,
+        "change": 2.21,
         "change_pct": 0.12
       },
       {
+        "name": "Industrial",
+        "value": 7305.83,
+        "change": 9.46,
+        "change_pct": 0.13
+      },
+      {
         "name": "Holding Firms",
-        "value": 4270.79,
-        "change": 41.63,
-        "change_pct": 0.96
+        "value": 4271.53,
+        "change": 40.89,
+        "change_pct": 0.95
       },
       {
         "name": "Services",
-        "value": 2735.29,
-        "change": 29.85,
-        "change_pct": 1.08
+        "value": 2734.14,
+        "change": 31.0,
+        "change_pct": 1.12
       },
       {
         "name": "Mining and Oil",
-        "value": 16239.3,
-        "change": 186.16,
-        "change_pct": 1.13
+        "value": 16244.09,
+        "change": 181.37,
+        "change_pct": 1.1
       },
       {
         "name": "Property",
-        "value": 1652.75,
-        "change": 1.82,
-        "change_pct": 0.11
+        "value": 1653.16,
+        "change": 1.41,
+        "change_pct": 0.09
       }
     ],
     "market_summary": {
-      "Total Volume": 153197496.0,
-      "Total Trades": 44489.0,
-      "Total Value": 2080002644.0,
+      "Total Volume": 153326829.0,
+      "Total Trades": 44583.0,
+      "Total Value": 2085682112.0,
       "Advances": 60.0,
       "Declines": 92.0,
       "Unchanged": 61.0
@@ -67,7 +67,7 @@
     {
       "symbol": "SM",
       "name": "SM Investments Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": null,
       "status": "Open",
       "market_cap": 725511660000.0,
@@ -84,17 +84,17 @@
       "change_amount": 8.5,
       "change_pct": 1.42,
       "high": 600.0,
-      "value": 72984975.0,
+      "value": 73677030.0,
       "low": 590.0,
-      "volume": 123060.0,
-      "average_price": 593.08,
+      "volume": 124230.0,
+      "average_price": 593.07,
       "fifty_two_week_high": 757.5,
       "fifty_two_week_low": 486.2
     },
     {
       "symbol": "SMPH",
       "name": "SM Prime Holdings, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/112/cl53197f55r962.jpg",
       "status": "Open",
       "market_cap": 454857004704.0,
@@ -111,9 +111,9 @@
       "change_amount": 0.02,
       "change_pct": 0.12,
       "high": 16.08,
-      "value": 3911716.0,
+      "value": 3914920.0,
       "low": 15.94,
-      "volume": 244400.0,
+      "volume": 244600.0,
       "average_price": 16.01,
       "fifty_two_week_high": 24.15,
       "fifty_two_week_low": 15.4
@@ -121,7 +121,7 @@
     {
       "symbol": "JFC",
       "name": "Jollibee Foods Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/co_JFC_logo.jpg",
       "status": "Open",
       "market_cap": 164182644346.0,
@@ -138,9 +138,9 @@
       "change_amount": 2.6,
       "change_pct": 1.77,
       "high": 146.5,
-      "value": 18944310.0,
+      "value": 19154404.0,
       "low": 143.3,
-      "volume": 131520.0,
+      "volume": 132980.0,
       "average_price": 144.04,
       "fifty_two_week_high": 221.8,
       "fifty_two_week_low": 119.7
@@ -148,7 +148,7 @@
     {
       "symbol": "AC",
       "name": "Ayala Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/57/cl691d7039r503.png",
       "status": "Open",
       "market_cap": 310829206077.0,
@@ -157,13 +157,13 @@
       "issued_shares": 636592277.0,
       "free_float_pct": 51.4,
       "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 497.8,
+      "last_traded_price": 497.2,
       "open": 501.0,
       "previous_close": 501.0,
       "previous_close_date": "Dec 14, 2026",
       "change": "down",
-      "change_amount": 3.2,
-      "change_pct": 0.64,
+      "change_amount": 3.8,
+      "change_pct": 0.76,
       "high": 501.0,
       "value": 12881838.0,
       "low": 490.0,
@@ -175,7 +175,7 @@
     {
       "symbol": "ALI",
       "name": "Ayala Land, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/180/cl53741ab0r275.JPG",
       "status": "Open",
       "market_cap": 189234398943.56,
@@ -192,9 +192,9 @@
       "change_amount": 0.02,
       "change_pct": 0.15,
       "high": 13.3,
-      "value": 19190754.0,
+      "value": 19270314.0,
       "low": 13.04,
-      "volume": 1457900.0,
+      "volume": 1463900.0,
       "average_price": 13.16,
       "fifty_two_week_high": 23.65,
       "fifty_two_week_low": 12.38
@@ -202,7 +202,7 @@
     {
       "symbol": "BDO",
       "name": "BDO Unibank, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/bdoLOGO1.jpg",
       "status": "Open",
       "market_cap": 636096943119.2,
@@ -211,17 +211,17 @@
       "issued_shares": 5336383751.0,
       "free_float_pct": 44.21,
       "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 118.4,
+      "last_traded_price": 118.3,
       "open": 119.1,
       "previous_close": 119.2,
       "previous_close_date": "Dec 14, 2026",
       "change": "down",
-      "change_amount": 0.8,
-      "change_pct": 0.67,
+      "change_amount": 0.9,
+      "change_pct": 0.76,
       "high": 119.1,
-      "value": 157926833.0,
+      "value": 157937489.0,
       "low": 117.2,
-      "volume": 1335210.0,
+      "volume": 1335300.0,
       "average_price": 118.28,
       "fifty_two_week_high": 144.6,
       "fifty_two_week_low": 109.2
@@ -229,7 +229,7 @@
     {
       "symbol": "BPI",
       "name": "Bank of the Philippine Islands",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/234/cl61a83813r307.jpg",
       "status": "Open",
       "market_cap": 512423098287.75,
@@ -256,7 +256,7 @@
     {
       "symbol": "GLO",
       "name": "Globe Telecom, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/69/cl619dfd54r447.png",
       "status": "Open",
       "market_cap": 177173678150.0,
@@ -283,7 +283,7 @@
     {
       "symbol": "MBT",
       "name": "Metropolitan Bank & Trust Company",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/128/cl5ee1971ar919.png",
       "status": "Open",
       "market_cap": 278390022854.5,
@@ -300,9 +300,9 @@
       "change_amount": 0.0,
       "change_pct": 0.0,
       "high": 62.25,
-      "value": 39342688.5,
+      "value": 39368696.5,
       "low": 61.35,
-      "volume": 636790.0,
+      "volume": 637210.0,
       "average_price": 61.78,
       "fifty_two_week_high": 78.25,
       "fifty_two_week_low": 58.5
@@ -310,7 +310,7 @@
     {
       "symbol": "URC",
       "name": "Universal Robina Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/124/cl5b0fbcaer79.png",
       "status": "Open",
       "market_cap": 132266831004.0,
@@ -327,9 +327,9 @@
       "change_amount": 0.7,
       "change_pct": 1.11,
       "high": 63.25,
-      "value": 9395709.0,
+      "value": 9421252.0,
       "low": 62.0,
-      "volume": 150880.0,
+      "volume": 151290.0,
       "average_price": 62.27,
       "fifty_two_week_high": 82.0,
       "fifty_two_week_low": 55.1
@@ -337,7 +337,7 @@
     {
       "symbol": "TEL",
       "name": "PLDT Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/6/cl5760e7b5r301.jpg",
       "status": "Open",
       "market_cap": 198987368775.0,
@@ -346,13 +346,13 @@
       "issued_shares": 218779886.0,
       "free_float_pct": 42.08,
       "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 941.0,
+      "last_traded_price": 940.5,
       "open": 926.0,
       "previous_close": 921.0,
       "previous_close_date": "Dec 14, 2026",
       "change": "up",
-      "change_amount": 20.0,
-      "change_pct": 2.17,
+      "change_amount": 19.5,
+      "change_pct": 2.12,
       "high": 942.0,
       "value": 33303165.0,
       "low": 925.0,
@@ -364,7 +364,7 @@
     {
       "symbol": "JGS",
       "name": "JG Summit Holdings, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/co_JGS_logo.gif",
       "status": "Open",
       "market_cap": 128759240224.96,
@@ -373,13 +373,13 @@
       "issued_shares": 7520983658.0,
       "free_float_pct": 41.72,
       "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 16.88,
+      "last_traded_price": 16.9,
       "open": 17.12,
       "previous_close": 17.12,
       "previous_close_date": "Dec 14, 2026",
       "change": "down",
-      "change_amount": 0.24,
-      "change_pct": 1.4,
+      "change_amount": 0.22,
+      "change_pct": 1.29,
       "high": 17.16,
       "value": 1975920.0,
       "low": 16.8,
@@ -391,7 +391,7 @@
     {
       "symbol": "LTG",
       "name": "LT Group, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/co_LTG_logo.png",
       "status": "Open",
       "market_cap": 167298672223.94,
@@ -409,7 +409,7 @@
       "change_pct": 0.0,
       "high": 15.52,
       "value": 5074044.0,
-      "low": 15.44,
+      "low": 15.42,
       "volume": 327900.0,
       "average_price": 15.47,
       "fifty_two_week_high": 16.2,
@@ -418,7 +418,7 @@
     {
       "symbol": "PGOLD",
       "name": "Puregold Price Club, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/629/cl5434f0b1r53.jpg",
       "status": "Open",
       "market_cap": 120389752307.0,
@@ -435,9 +435,9 @@
       "change_amount": 0.1,
       "change_pct": 0.24,
       "high": 42.0,
-      "value": 12025360.0,
+      "value": 12046310.0,
       "low": 40.0,
-      "volume": 288500.0,
+      "volume": 289000.0,
       "average_price": 41.68,
       "fifty_two_week_high": 49.1,
       "fifty_two_week_low": 35.45
@@ -445,7 +445,7 @@
     {
       "symbol": "RRHI",
       "name": "Robinsons Retail Holdings, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/646/cl530e9909r430.jpg",
       "status": "Suspended",
       "market_cap": 40493504330.0,
@@ -464,7 +464,7 @@
     {
       "symbol": "GTCAP",
       "name": "GT Capital Holdings, Inc.",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/GTCAP_logo.jpg",
       "status": "Open",
       "market_cap": 93132112336.2,
@@ -491,7 +491,7 @@
     {
       "symbol": "SECB",
       "name": "Security Bank Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/32/cl530aeab8r477.jpg",
       "status": "Open",
       "market_cap": 45325364053.05,
@@ -518,7 +518,7 @@
     {
       "symbol": "CBC",
       "name": "China Banking Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/184/cl6678d50er243.png",
       "status": "Open",
       "market_cap": 145601656949.2,
@@ -535,9 +535,9 @@
       "change_amount": 0.7,
       "change_pct": 1.29,
       "high": 55.0,
-      "value": 31059145.5,
+      "value": 31168745.5,
       "low": 53.65,
-      "volume": 569390.0,
+      "volume": 571390.0,
       "average_price": 54.55,
       "fifty_two_week_high": 71.0,
       "fifty_two_week_low": 47.1
@@ -545,7 +545,7 @@
     {
       "symbol": "MEG",
       "name": "Megaworld Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/127/cl5d098929r713.jpg",
       "status": "Open",
       "market_cap": 64663765744.0,
@@ -572,7 +572,7 @@
     {
       "symbol": "SMC",
       "name": "San Miguel Corporation",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": null,
       "status": "Open",
       "market_cap": 157337174808.0,
@@ -599,7 +599,7 @@
     {
       "symbol": "MER",
       "name": "Manila Electric Company",
-      "as_of": "Dec 15, 2026 11:59 AM",
+      "as_of": "Dec 15, 2026 01:00 PM",
       "logo_url": "https://edge.pse.com.ph/clogo/co_MER_logo.gif",
       "status": "Open",
       "market_cap": 493666518942.0,
@@ -616,9 +616,9 @@
       "change_amount": 12.4,
       "change_pct": 2.83,
       "high": 452.4,
-      "value": 156621162.0,
+      "value": 156976978.0,
       "low": 439.0,
-      "volume": 348130.0,
+      "volume": 348920.0,
       "average_price": 449.89,
       "fifty_two_week_high": 679.5,
       "fifty_two_week_low": 338.2
