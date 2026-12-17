@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-17 07:00:44",
+  "generated_utc": "2026-12-17 08:00:50",
   "source": "https://edge.pse.com.ph",
   "index": {
-    "as_of": "Dec 17, 2026 3:00 PM",
+    "as_of": "Dec 17, 2026 3:59 PM",
     "market_status": "CLOSED",
     "indices": [
       {
@@ -57,7 +57,7 @@
     "market_summary": {
       "Total Volume": 396776592.0,
       "Total Trades": 79507.0,
-      "Total Value": 9370618758.0,
+      "Total Value": 9386000447.0,
       "Advances": 75.0,
       "Declines": 84.0,
       "Unchanged": 71.0
@@ -354,9 +354,9 @@
       "change_amount": 10.5,
       "change_pct": 1.14,
       "high": 919.5,
-      "value": 176557995.0,
+      "value": 177012995.0,
       "low": 906.0,
-      "volume": 193840.0,
+      "volume": 194340.0,
       "average_price": 910.84,
       "fifty_two_week_high": 1445.0,
       "fifty_two_week_low": 900.0
@@ -381,9 +381,9 @@
       "change_amount": 0.0,
       "change_pct": 0.0,
       "high": 16.88,
-      "value": 5069872.0,
+      "value": 5316832.0,
       "low": 16.62,
-      "volume": 302000.0,
+      "volume": 316700.0,
       "average_price": 16.79,
       "fifty_two_week_high": 31.5,
       "fifty_two_week_low": 16.1
