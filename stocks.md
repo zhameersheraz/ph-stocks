@@ -1,6 +1,6 @@
 # ph-stocks — Philippine Stock Exchange snapshot
 
-_Last updated: **2026-12-20 03:30:42** UTC_
+_Last updated: **2026-12-20 04:30:37** UTC_
 
 _Source: [PSE Edge](https://edge.pse.com.ph) — refreshed every hour_
 
@@ -33,7 +33,7 @@ _Source: [PSE Edge](https://edge.pse.com.ph) — refreshed every hour_
 
 ## Stocks
 
-_Tracking 21 Philippine blue chips._
+_Tracking 20 Philippine blue chips._
 
 | Symbol | Last | Open | High | Low | Prev Close | Change | Volume | Value | Mkt Cap |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
@@ -46,7 +46,6 @@ _Tracking 21 Philippine blue chips._
 | **GTCAP** | ₱421.20 | ₱428.00 | ₱430.40 | ₱421.20 | ₱428.00 | ▼ -6.80 (-1.59%) | 152.6K | 64.32M | 92.14B |
 | **JFC** | ₱144.00 | ₱142.00 | ₱145.00 | ₱142.00 | ₱142.00 | ▲ +2.00 (+1.41%) | 546.0K | 78.50M | 159.14B |
 | **JGS** | ₱17.42 | ₱16.82 | ₱17.42 | ₱16.82 | ₱16.80 | ▲ +0.62 (+3.69%) | 3.01M | 52.19M | 126.35B |
-| **LTG** | ₱14.82 | ₱14.92 | ₱15.18 | ₱14.82 | ₱14.80 | ▲ +0.02 (+0.14%) | 2.91M | 43.45M | 160.16B |
 | **MBT** | ₱62.30 | ₱61.00 | ₱62.30 | ₱61.00 | ₱61.00 | ▲ +1.30 (+2.13%) | 3.80M | 235.99M | 274.34B |
 | **MEG** | ₱2.04 | ₱1.99 | ₱2.04 | ₱1.98 | ₱1.98 | ▲ +0.06 (+3.03%) | 20.20M | 40.87M | 64.02B |
 | **MER** | ₱420.00 | ₱433.20 | ₱437.00 | ₱420.00 | ₱430.00 | ▼ -10.00 (-2.33%) | 928.8K | 394.23M | 484.65B |

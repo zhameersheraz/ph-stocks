@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20 03:30:42",
+  "generated_utc": "2026-12-20 04:30:37",
   "source": "https://edge.pse.com.ph",
   "index": {
     "as_of": "Dec 18, 2026 5:29 PM",
@@ -387,33 +387,6 @@
       "average_price": 17.35,
       "fifty_two_week_high": 31.5,
       "fifty_two_week_low": 16.1
-    },
-    {
-      "symbol": "LTG",
-      "name": "LT Group, Inc.",
-      "as_of": "Dec 18, 2026 02:50 PM",
-      "logo_url": "https://edge.pse.com.ph/clogo/co_LTG_logo.png",
-      "status": "Open",
-      "market_cap": 160156555557.2,
-      "outstanding_shares": 10821388889.0,
-      "listed_shares": 10821388889.0,
-      "issued_shares": 10821388889.0,
-      "free_float_pct": 25.63,
-      "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 14.82,
-      "open": 14.92,
-      "previous_close": 14.8,
-      "previous_close_date": "Dec 17, 2026",
-      "change": "up",
-      "change_amount": 0.02,
-      "change_pct": 0.14,
-      "high": 15.18,
-      "value": 43448352.0,
-      "low": 14.82,
-      "volume": 2912000.0,
-      "average_price": 14.92,
-      "fifty_two_week_high": 16.2,
-      "fifty_two_week_low": 13.8
     },
     {
       "symbol": "PGOLD",
