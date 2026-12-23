@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-22 23:00:49",
+  "generated_utc": "2026-12-23 00:00:47",
   "source": "https://edge.pse.com.ph",
   "index": {
-    "as_of": "Dec 22, 2026 5:29 PM",
+    "as_of": "Dec 23, 2026 8:00 AM",
     "market_status": "CLOSED",
     "indices": [
       {
@@ -55,12 +55,12 @@
       }
     ],
     "market_summary": {
-      "Total Volume": 424321094.0,
-      "Total Trades": 75257.0,
-      "Total Value": 7770547335.0,
-      "Advances": 112.0,
-      "Declines": 72.0,
-      "Unchanged": 57.0
+      "Total Volume": 0.0,
+      "Total Trades": 0.0,
+      "Total Value": 0.0,
+      "Advances": 0.0,
+      "Declines": 0.0,
+      "Unchanged": 0.0
     }
   },
   "stocks": [
@@ -153,7 +153,7 @@
       "status": "Open",
       "market_cap": 314551711539.0,
       "outstanding_shares": 620417577.0,
-      "listed_shares": 631016558.0,
+      "listed_shares": 631121764.0,
       "issued_shares": 636592277.0,
       "free_float_pct": 51.4,
       "foreign_ownership_limit_pct": 40.0,
@@ -314,7 +314,7 @@
       "logo_url": "https://edge.pse.com.ph/clogo/124/cl5b0fbcaer79.png",
       "status": "Open",
       "market_cap": 121602653250.4,
-      "outstanding_shares": 2095934508.0,
+      "outstanding_shares": 2040312974.0,
       "listed_shares": 2230160190.0,
       "issued_shares": 2230160190.0,
       "free_float_pct": 42.21,
@@ -568,60 +568,6 @@
       "average_price": 2.04,
       "fifty_two_week_high": 2.38,
       "fifty_two_week_low": 1.92
-    },
-    {
-      "symbol": "SMC",
-      "name": "San Miguel Corporation",
-      "as_of": "Dec 22, 2026 02:50 PM",
-      "logo_url": null,
-      "status": "Open",
-      "market_cap": 154953278220.0,
-      "outstanding_shares": 2383896588.0,
-      "listed_shares": 2340981689.0,
-      "issued_shares": 2383896588.0,
-      "free_float_pct": 20.69,
-      "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 64.0,
-      "open": 65.55,
-      "previous_close": 65.0,
-      "previous_close_date": "Dec 22, 2026",
-      "change": "down",
-      "change_amount": 1.0,
-      "change_pct": 1.54,
-      "high": 66.5,
-      "value": 4829317.0,
-      "low": 63.8,
-      "volume": 74940.0,
-      "average_price": 64.44,
-      "fifty_two_week_high": 86.0,
-      "fifty_two_week_low": 55.0
-    },
-    {
-      "symbol": "MER",
-      "name": "Manila Electric Company",
-      "as_of": "Dec 22, 2026 02:50 PM",
-      "logo_url": "https://edge.pse.com.ph/clogo/co_MER_logo.gif",
-      "status": "Open",
-      "market_cap": 496596959465.4,
-      "outstanding_shares": 1127092509.0,
-      "listed_shares": 1127271117.0,
-      "issued_shares": 1127271117.0,
-      "free_float_pct": 26.08,
-      "foreign_ownership_limit_pct": 40.0,
-      "last_traded_price": 442.0,
-      "open": 440.6,
-      "previous_close": 440.6,
-      "previous_close_date": "Dec 22, 2026",
-      "change": "up",
-      "change_amount": 1.4,
-      "change_pct": 0.32,
-      "high": 443.0,
-      "value": 227487192.0,
-      "low": 434.4,
-      "volume": 516830.0,
-      "average_price": 440.16,
-      "fifty_two_week_high": 679.5,
-      "fifty_two_week_low": 338.2
     }
   ]
 }
