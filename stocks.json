@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27 22:00:42",
+  "generated_utc": "2026-12-27 23:00:42",
   "source": "https://edge.pse.com.ph",
   "index": {
     "as_of": "Dec 23, 2026 5:30 PM",
@@ -457,7 +457,7 @@
       "previous_close": 38.0,
       "previous_close_date": "Jul 10, 2026",
       "fifty_two_week_high": 66.75,
-      "fifty_two_week_low": 32.4,
+      "fifty_two_week_low": 33.0,
       "last_traded_price": 38.0,
       "note": "Suspended — showing previous close"
     },
