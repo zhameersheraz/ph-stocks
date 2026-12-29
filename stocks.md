@@ -1,11 +1,11 @@
 # ph-stocks — Philippine Stock Exchange snapshot
 
-_Last updated: **2026-12-29 07:30:42** UTC_
+_Last updated: **2026-12-29 08:30:41** UTC_
 
 _Source: [PSE Edge](https://edge.pse.com.ph) — refreshed every hour_
 
 **Market status:** `CLOSED`  
-**As of:** Dec 29, 2026 3:30 PM  
+**As of:** Dec 29, 2026 4:29 PM  
 
 ## Indices
 
